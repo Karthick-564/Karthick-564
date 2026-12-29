@@ -39,6 +39,6 @@ Analysis of 1.7M US flight records to find the root causes of delays.
 
 LinkedIn:
 www.linkedin.com/in/karthick-n-18909332a
+Leetcode:
+https://leetcode.com/u/L6hEFd1q9V/
 
-Email:
-nkarthick564@gmail.com
